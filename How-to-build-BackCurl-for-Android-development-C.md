@@ -22,6 +22,10 @@ cd ${BACKCURL_ROOT}/backcurl-android/
 [x86] StaticLibrary  : libbackcurl.a
 [mips] Compile++      : backcurl <= BackCurl.cpp
 [mips] StaticLibrary  : libbackcurl.a
-
-
 ```
+
+## Step 3
+### The library file has been generated to ${BACKCURL_ROOT}/backcurl-android/obj/local/
+
+## Step 4
+### Apply it to your project android.mk, remember libcurl dependencies is needed.
